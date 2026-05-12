@@ -10,4 +10,3 @@ Based on human-centered HCI and UX, I aim to build solid skills from front-end t
 ## Contect Me
 - Email: syhy7051@gmail.com
 - LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/sihyeong-lee-0a026b26b/)
-- Blog: [Visit My Blog](https://syhyeong.vercel.app/)
